@@ -1,0 +1,828 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jeep Commander Overland T270 2021/2022 | Fernando Gallindo</title>
+  <meta name="description" content="Jeep Commander Overland T270 1.3 Turbo Flex Automático 2021/2022, 56.607 km, veículo em dia e FIPE de referência R$ 154.823,00.">
+  <style>
+    :root {
+      --ink: #171717;
+      --muted: #66635e;
+      --paper: #f8f7f4;
+      --line: #e7e2d8;
+      --soft: #efede8;
+      --forest: #26302b;
+      --red: #9f1f27;
+      --gold: #b89862;
+      --white: #fff;
+      --shadow: 0 14px 34px rgba(18, 18, 18, .08);
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: "Inter", "Segoe UI", Arial, Helvetica, sans-serif;
+      color: var(--ink);
+      background: var(--paper);
+      line-height: 1.45;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a { color: inherit; text-decoration: none; }
+    img { display: block; width: 100%; }
+
+    .hero {
+      min-height: 74vh;
+      position: relative;
+      color: var(--white);
+      display: grid;
+      align-items: end;
+      overflow: hidden;
+      background: #111;
+    }
+
+    .hero::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background:
+        linear-gradient(90deg, rgba(9,10,10,.66) 0%, rgba(9,10,10,.36) 44%, rgba(9,10,10,.08) 100%),
+        linear-gradient(0deg, rgba(9,10,10,.66) 0%, rgba(9,10,10,.08) 58%, rgba(9,10,10,.14) 100%),
+        url("assets/foto-01.jpeg") center / cover;
+    }
+
+    .nav {
+      position: absolute;
+      z-index: 3;
+      top: 0;
+      left: 0;
+      right: 0;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 24px clamp(18px, 5vw, 72px);
+      color: var(--white);
+    }
+
+    .brand {
+      font-weight: 800;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+      font-size: 13px;
+    }
+
+    .nav a,
+    .cta {
+      border: 1px solid rgba(255,255,255,.38);
+      padding: 12px 18px;
+      min-height: 46px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      font-weight: 800;
+      font-size: 14px;
+      background: rgba(255,255,255,.12);
+      backdrop-filter: blur(14px);
+      border-radius: 999px;
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      padding: 112px clamp(18px, 5vw, 72px) 76px;
+      width: min(860px, 100%);
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 18px;
+      color: #efe9dc;
+      font-weight: 800;
+      text-transform: uppercase;
+      font-size: 11px;
+      letter-spacing: .08em;
+    }
+
+    .eyebrow::before {
+      content: "";
+      width: 44px;
+      height: 2px;
+      background: var(--gold);
+    }
+
+    h1 {
+      font-size: clamp(38px, 5.4vw, 64px);
+      line-height: 1.03;
+      margin: 0 0 18px;
+      letter-spacing: -.02em;
+      max-width: 760px;
+      font-weight: 800;
+    }
+
+    .lead {
+      font-size: clamp(17px, 1.45vw, 20px);
+      max-width: 640px;
+      margin: 0 0 28px;
+      color: rgba(255,255,255,.9);
+      line-height: 1.55;
+    }
+
+    .hero-actions {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+
+    .button {
+      min-height: 50px;
+      padding: 14px 18px;
+      border: 0;
+      font-weight: 800;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      cursor: pointer;
+      font-size: 14px;
+      border-radius: 999px;
+      transition: transform .18s ease, box-shadow .18s ease, background .18s ease;
+    }
+
+    .button:hover {
+      transform: translateY(-1px);
+    }
+
+    .button.primary {
+      background: var(--red);
+      color: var(--white);
+      box-shadow: 0 10px 24px rgba(159,31,39,.18);
+    }
+
+    .button.secondary {
+      background: var(--white);
+      color: var(--ink);
+      box-shadow: none;
+      border: 1px solid rgba(18,18,18,.08);
+    }
+
+    .copy-block .button {
+      margin-top: 8px;
+      margin-right: 10px;
+    }
+
+    .next-peek { display: none; }
+
+    main { background: var(--paper); }
+
+    section > .split,
+    section > .section-head,
+    section > .highlights,
+    section > .features,
+    section > .gallery,
+    section > .checks,
+    .contact-panel {
+      max-width: 1180px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      border-bottom: 1px solid var(--line);
+      background: var(--white);
+      max-width: 1180px;
+      margin: 26px auto 0;
+      position: relative;
+      z-index: 4;
+      border: 1px solid var(--line);
+      box-shadow: none;
+      border-radius: 8px;
+      overflow: hidden;
+    }
+
+    .stat {
+      padding: 22px clamp(18px, 4vw, 36px);
+      border-right: 1px solid var(--line);
+      background: var(--white);
+    }
+
+    .stat:last-child { border-right: 0; }
+    .stat strong {
+      display: block;
+      font-size: clamp(21px, 2.2vw, 30px);
+      line-height: 1.05;
+      margin-bottom: 6px;
+      letter-spacing: -.02em;
+    }
+    .stat span {
+      color: var(--muted);
+      font-weight: 700;
+      font-size: 13px;
+      text-transform: uppercase;
+      letter-spacing: .05em;
+    }
+
+    section {
+      padding: 62px clamp(18px, 5vw, 72px);
+    }
+
+    .section-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: end;
+      gap: 22px;
+      margin-bottom: 28px;
+    }
+
+    h2 {
+      margin: 0;
+      font-size: clamp(28px, 3vw, 42px);
+      line-height: 1.08;
+      letter-spacing: -.02em;
+      font-weight: 800;
+    }
+
+    .section-head p {
+      color: var(--muted);
+      margin: 0;
+      max-width: 460px;
+      font-size: 16px;
+      line-height: 1.6;
+    }
+
+    .split {
+      display: grid;
+      grid-template-columns: 1.1fr .9fr;
+      gap: 48px;
+      align-items: center;
+    }
+
+    .showcase {
+      display: grid;
+      grid-template-columns: 1.25fr .75fr;
+      gap: 14px;
+    }
+
+    .showcase button,
+    .gallery button {
+      border: 0;
+      padding: 0;
+      cursor: pointer;
+      background: transparent;
+      overflow: hidden;
+      position: relative;
+      border-radius: 8px;
+    }
+
+    .showcase img,
+    .gallery img {
+      height: 100%;
+      object-fit: cover;
+      aspect-ratio: 4 / 3;
+      transition: transform .35s ease;
+      background: var(--soft);
+    }
+
+    .showcase button:hover img,
+    .gallery button:hover img { transform: scale(1.035); }
+
+    .stack {
+      display: grid;
+      gap: 12px;
+    }
+
+    .copy-block p {
+      color: #3b3b38;
+      font-size: 18px;
+      line-height: 1.62;
+      margin: 0 0 18px;
+    }
+
+    .copy-block {
+      max-width: 520px;
+    }
+
+    .highlights {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+      margin-top: 28px;
+    }
+
+    .highlight,
+    .check-card,
+    .contact-panel {
+      background: var(--white);
+      border: 1px solid var(--line);
+      box-shadow: none;
+      border-radius: 8px;
+    }
+
+    .highlight {
+      padding: 24px;
+      min-height: 150px;
+    }
+
+    .highlight .icon {
+      width: 38px;
+      height: 38px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 999px;
+      background: var(--soft);
+      color: var(--gold);
+      font-size: 13px;
+      font-weight: 900;
+      margin-bottom: 14px;
+    }
+
+    .highlight h3,
+    .check-card h3 {
+      margin: 0 0 8px;
+      font-size: 20px;
+    }
+
+    .highlight p,
+    .check-card p {
+      margin: 0;
+      color: var(--muted);
+      line-height: 1.55;
+    }
+
+    .band {
+      background: #ffffff;
+      color: var(--ink);
+      border-top: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .band .section-head p { color: var(--muted); }
+
+    .features {
+      columns: 2;
+      column-gap: 46px;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .features li {
+      break-inside: avoid;
+      padding: 16px 0 16px 34px;
+      border-bottom: 1px solid var(--line);
+      position: relative;
+      font-size: 18px;
+      line-height: 1.5;
+    }
+
+    .features li::before {
+      content: "+";
+      position: absolute;
+      left: 0;
+      top: 16px;
+      color: var(--gold);
+      font-weight: 900;
+    }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 14px;
+    }
+
+    .gallery button:first-child {
+      grid-column: span 2;
+      grid-row: span 2;
+    }
+
+    .gallery button:first-child img { aspect-ratio: 1 / 1; }
+
+    .checks {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+    }
+
+    .check-card { padding: 24px; }
+
+    .contact {
+      background:
+        linear-gradient(90deg, rgba(248,247,244,.98), rgba(248,247,244,.9)),
+        url("assets/foto-03.jpeg") center / cover;
+    }
+
+    .contact-panel {
+      max-width: 680px;
+      padding: clamp(26px, 5vw, 46px);
+      box-shadow: none;
+      backdrop-filter: blur(6px);
+    }
+
+    .contact-panel h2 { margin-bottom: 16px; }
+    .contact-panel p {
+      margin: 0 0 22px;
+      color: #3f403c;
+      font-size: 18px;
+      line-height: 1.6;
+    }
+
+    .seller {
+      display: grid;
+      gap: 8px;
+      padding: 18px 0 24px;
+      border-top: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+      margin-bottom: 24px;
+      font-size: 18px;
+    }
+
+    .seller strong {
+      font-size: 22px;
+      letter-spacing: -.01em;
+    }
+
+    footer {
+      padding: 28px clamp(18px, 5vw, 72px);
+      color: var(--muted);
+      font-size: 13px;
+      background: var(--white);
+      border-top: 1px solid var(--line);
+    }
+
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      background: rgba(0,0,0,.9);
+      z-index: 20;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+    }
+
+    .lightbox.open { display: flex; }
+    .lightbox img {
+      max-width: min(1100px, 94vw);
+      max-height: 86vh;
+      width: auto;
+      box-shadow: var(--shadow);
+    }
+
+    .close {
+      position: fixed;
+      top: 18px;
+      right: 18px;
+      width: 48px;
+      height: 48px;
+      border: 1px solid rgba(255,255,255,.5);
+      background: rgba(255,255,255,.12);
+      color: var(--white);
+      font-size: 26px;
+      cursor: pointer;
+    }
+
+    .mobile-offer {
+      display: none;
+    }
+
+    @media (max-width: 900px) {
+      .hero { min-height: 72vh; }
+      .hero::before {
+        background:
+          linear-gradient(90deg, rgba(9,10,10,.86) 0%, rgba(9,10,10,.62) 54%, rgba(9,10,10,.18) 100%),
+          linear-gradient(0deg, rgba(9,10,10,.86) 0%, rgba(9,10,10,.16) 52%, rgba(9,10,10,.36) 100%),
+          url("assets/foto-01.jpeg") center / cover;
+      }
+      .nav { padding: 18px; }
+      .nav a { display: none; }
+      .brand { font-size: 13px; }
+      .hero-content { padding: 92px 18px 52px; }
+      .eyebrow {
+        font-size: 12px;
+        line-height: 1.35;
+        margin-bottom: 14px;
+      }
+      h1 {
+        font-size: clamp(32px, 9vw, 44px);
+        line-height: 1.08;
+        margin-bottom: 14px;
+      }
+      .lead {
+        font-size: 17px;
+        line-height: 1.55;
+        margin-bottom: 22px;
+      }
+      .hero-actions { gap: 10px; }
+      .button {
+        min-height: 54px;
+        padding: 15px 16px;
+        font-size: 15px;
+        text-align: center;
+        line-height: 1.2;
+      }
+      .stats,
+      .split,
+      .highlights,
+      .checks {
+        grid-template-columns: 1fr;
+      }
+      .stats {
+        grid-template-columns: 1fr 1fr;
+        margin: 0 14px;
+        border-radius: 8px;
+      }
+      .stat {
+        border-right: 0;
+        border-bottom: 1px solid var(--line);
+        padding: 20px 18px;
+      }
+      .stat:nth-child(odd) {
+        border-right: 1px solid var(--line);
+      }
+      .stat strong {
+        font-size: 24px;
+      }
+      .stat span {
+        font-size: 12px;
+        line-height: 1.25;
+      }
+      .showcase,
+      .gallery {
+        grid-template-columns: 1fr 1fr;
+      }
+      .section-head {
+        display: grid;
+        align-items: start;
+      }
+      .features { columns: 1; }
+      section { padding: 46px 18px; }
+      h2 {
+        font-size: 32px;
+        line-height: 1.08;
+      }
+      .section-head {
+        gap: 12px;
+        margin-bottom: 22px;
+      }
+      .section-head p,
+      .copy-block p,
+      .contact-panel p {
+        font-size: 16px;
+        line-height: 1.6;
+      }
+      .highlight,
+      .check-card {
+        padding: 20px;
+      }
+      .features li {
+        font-size: 16px;
+        line-height: 1.55;
+        padding: 14px 0 14px 30px;
+      }
+      .features li::before { top: 14px; }
+      .next-peek { display: none; }
+      .contact-panel {
+        padding: 24px 18px;
+      }
+      .seller {
+        font-size: 16px;
+      }
+      .seller strong {
+        font-size: 20px;
+      }
+      .mobile-offer {
+        min-height: 56px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin: 0 18px 22px;
+        background: var(--red);
+        color: var(--white);
+        font-weight: 900;
+        box-shadow: 0 10px 24px rgba(159,31,39,.18);
+        border: 1px solid rgba(255,255,255,.32);
+        border-radius: 999px;
+      }
+    }
+
+    @media (max-width: 560px) {
+      h1 { font-size: 32px; }
+      .button {
+        width: 100%;
+        margin-right: 0;
+      }
+      .stats {
+        grid-template-columns: 1fr;
+      }
+      .stat:nth-child(odd) {
+        border-right: 0;
+      }
+      .showcase,
+      .gallery {
+        grid-template-columns: 1fr;
+      }
+      .gallery button:first-child {
+        grid-column: auto;
+        grid-row: auto;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <nav class="nav" aria-label="Navegação principal">
+      <div class="brand">Jeep Commander Overland T270</div>
+      <a href="https://wa.me/557581899850?text=Ol%C3%A1%2C%20Fernando%20Gallindo.%20Tenho%20interesse%20no%20Jeep%20Commander%20Overland%20T270%202021%2F2022." target="_blank" rel="noopener">Falar com Fernando</a>
+    </nav>
+    <div class="hero-content">
+      <div class="eyebrow">2021/2022 • 56.607 km • Flex automático</div>
+      <h1>Jeep Commander Overland T270</h1>
+      <p class="lead">O SUV de presença imponente, interior premium e tecnologia de alto nível para quem quer conforto, status e versatilidade em um carro pronto para impressionar.</p>
+      <div class="hero-actions">
+        <a class="button primary" href="https://wa.me/557581899850?text=Ol%C3%A1%2C%20Fernando%20Gallindo.%20Quero%20negociar%20o%20Jeep%20Commander%20Overland%20T270." target="_blank" rel="noopener">Chamar no WhatsApp</a>
+        <a class="button secondary" href="https://wa.me/557581899850?text=Ol%C3%A1%2C%20Fernando%20Gallindo.%20Quero%20fazer%20uma%20proposta%20pelo%20Jeep%20Commander%20Overland%20T270." target="_blank" rel="noopener">Faça sua proposta</a>
+        <a class="button secondary" href="#galeria">Ver fotos do carro</a>
+      </div>
+    </div>
+    <a class="next-peek" href="#detalhes">FIPE ref. julho/2026: R$ 154.823,00</a>
+  </header>
+
+  <main>
+    <div class="stats" id="detalhes">
+      <div class="stat">
+        <strong>R$ 154.823</strong>
+        <span>FIPE de referência</span>
+      </div>
+      <div class="stat">
+        <strong>56.607 km</strong>
+        <span>Quilometragem no painel</span>
+      </div>
+      <div class="stat">
+        <strong>Em dia</strong>
+        <span>Sem débito informado</span>
+      </div>
+      <div class="stat">
+        <strong>Overland</strong>
+        <span>Versão topo da linha</span>
+      </div>
+    </div>
+
+    <section>
+      <div class="split">
+        <div class="showcase" aria-label="Fotos em destaque">
+          <button data-photo="assets/foto-01.jpeg"><img src="assets/foto-01.jpeg" alt="Jeep Commander Overland visto de frente"></button>
+          <div class="stack">
+            <button data-photo="assets/foto-05.jpeg"><img src="assets/foto-05.jpeg" alt="Interior dianteiro com bancos em couro"></button>
+            <button data-photo="assets/foto-06.jpeg"><img src="assets/foto-06.jpeg" alt="Central multimídia do Jeep Commander"></button>
+          </div>
+        </div>
+        <div class="copy-block">
+          <h2>Um Commander que vende no primeiro olhar.</h2>
+          <p>Carro com presença de SUV grande, acabamento sofisticado e conjunto ideal para família, estrada e rotina executiva. A versão Overland entrega aquele pacote que o comprador procura: visual elegante, cabine refinada e tecnologia embarcada.</p>
+          <p>Nas fotos, o carro aparece com pintura clara muito valorizada, teto preto, rodas de liga leve, faróis em LED, interior em couro com acabamento matelassê, painel digital e multimídia ampla com navegação e CarPlay.</p>
+          <a class="button primary" href="https://wa.me/557581899850?text=Ol%C3%A1%2C%20Fernando.%20Vi%20a%20p%C3%A1gina%20do%20Commander%20e%20quero%20mais%20informa%C3%A7%C3%B5es." target="_blank" rel="noopener">Quero esse Commander</a>
+          <a class="button secondary" href="https://wa.me/557581899850?text=Ol%C3%A1%2C%20Fernando.%20Quero%20fazer%20uma%20proposta%20pelo%20Commander%20Overland." target="_blank" rel="noopener">Faça sua proposta</a>
+        </div>
+      </div>
+
+      <div class="highlights">
+        <article class="highlight">
+          <div class="icon">01</div>
+          <h3>Compra com confiança</h3>
+          <p>Veículo consta em dia nas imagens, sem débito informado de IPVA, multas e licenciamento.</p>
+        </article>
+        <article class="highlight">
+          <div class="icon">02</div>
+          <h3>Referência de mercado</h3>
+          <p>Consulta FIPE exibida para o modelo Jeep Commander Overland T270 1.3 TB Flex Automático.</p>
+        </article>
+        <article class="highlight">
+          <div class="icon">03</div>
+          <h3>Estado visual valorizado</h3>
+          <p>Fotos mostram exterior alinhado, interior íntegro e cofre do motor apresentado com cuidado.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="band">
+      <div class="section-head">
+        <h2>O que esse carro entrega</h2>
+        <p>Um pacote muito procurado: conforto de SUV premium, motor turbo flex, câmbio automático e a imponência da linha Commander.</p>
+      </div>
+      <ul class="features">
+        <li>Jeep Commander Overland T270 1.3 Turbo Flex Automático 2021/2022.</li>
+        <li>Quilometragem registrada no painel: 56.607 km.</li>
+        <li>Interior em couro escuro com acabamento matelassê nos bancos.</li>
+        <li>Central multimídia grande com navegação e conectividade CarPlay.</li>
+        <li>Painel de instrumentos digital com visual moderno.</li>
+        <li>Faróis e assinatura luminosa em LED, com frente imponente.</li>
+        <li>Rodas de liga leve e visual externo com teto preto.</li>
+        <li>Versatilidade de SUV grande para família, viagens e uso diário.</li>
+        <li>Motor turbo com proposta de boa resposta e conforto ao dirigir.</li>
+        <li>Cofre do motor fotografado em detalhes para análise do comprador.</li>
+      </ul>
+    </section>
+
+    <section id="galeria">
+      <div class="section-head">
+        <h2>Veja cada detalhe</h2>
+        <p>Fotos do exterior, interior, painel, multimídia e motor para uma análise mais completa antes do contato.</p>
+      </div>
+      <div class="gallery" aria-label="Galeria de fotos do Jeep Commander">
+        <button data-photo="assets/foto-02.jpeg"><img src="assets/foto-02.jpeg" alt="Vista frontal do Jeep Commander"></button>
+        <button data-photo="assets/foto-03.jpeg"><img src="assets/foto-03.jpeg" alt="Vista traseira lateral"></button>
+        <button data-photo="assets/foto-04.jpeg"><img src="assets/foto-04.jpeg" alt="Vista traseira"></button>
+        <button data-photo="assets/foto-05.jpeg"><img src="assets/foto-05.jpeg" alt="Bancos dianteiros"></button>
+        <button data-photo="assets/foto-06.jpeg"><img src="assets/foto-06.jpeg" alt="Central multimídia"></button>
+        <button data-photo="assets/foto-07.jpeg"><img src="assets/foto-07.jpeg" alt="Banco traseiro"></button>
+        <button data-photo="assets/foto-08.jpeg"><img src="assets/foto-08.jpeg" alt="Motor visto pela dianteira"></button>
+        <button data-photo="assets/foto-09.jpeg"><img src="assets/foto-09.jpeg" alt="Detalhe do motor e bateria"></button>
+        <button data-photo="assets/foto-10.jpeg"><img src="assets/foto-10.jpeg" alt="Motor completo"></button>
+        <button data-photo="assets/foto-11.jpeg"><img src="assets/foto-11.jpeg" alt="Cofre do motor aberto"></button>
+        <button data-photo="assets/foto-12.jpeg"><img src="assets/foto-12.jpeg" alt="Painel digital com quilometragem"></button>
+      </div>
+    </section>
+
+    <section>
+      <div class="section-head">
+        <h2>Principais pontos para analisar</h2>
+        <p>Para acelerar a decisão, aqui estão os pontos que mais importam para quem quer comprar com clareza.</p>
+      </div>
+      <div class="checks">
+        <article class="check-card">
+          <h3>Documentação</h3>
+          <p>Imagem mostra veículo em dia e sem débito informado, com opção de emissão do CRLV digital.</p>
+        </article>
+        <article class="check-card">
+          <h3>Valor de mercado</h3>
+          <p>FIPE exibida em R$ 154.823,00 para julho/2026, útil para comparar oportunidade e negociação.</p>
+        </article>
+        <article class="check-card">
+          <h3>Conjunto premium</h3>
+          <p>Overland T270 reúne acabamento, tecnologia, presença e conforto em um SUV de alto desejo.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="contact">
+      <div class="contact-panel">
+        <h2>Esse é o tipo de carro que não fica parado.</h2>
+        <p>Commander Overland, com visual premium, baixa quilometragem para o ano, FIPE apresentada e documentação em dia. Quem procura um SUV bonito, confortável e valorizado precisa ver esse carro de perto.</p>
+        <div class="seller">
+          <span>Contato para venda</span>
+          <strong>Fernando Gallindo</strong>
+          <span>+55 75 8189-9850</span>
+        </div>
+        <a class="button primary" href="https://wa.me/557581899850?text=Ol%C3%A1%2C%20Fernando%20Gallindo.%20Tenho%20interesse%20no%20Jeep%20Commander%20Overland%20T270%202021%2F2022%20com%2056.607%20km." target="_blank" rel="noopener">Negociar agora no WhatsApp</a>
+        <a class="button secondary" href="https://wa.me/557581899850?text=Ol%C3%A1%2C%20Fernando%20Gallindo.%20Quero%20fazer%20uma%20proposta%20pelo%20Jeep%20Commander%20Overland%20T270%202021%2F2022." target="_blank" rel="noopener">Faça sua proposta</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    Informações montadas a partir das imagens fornecidas. Recomenda-se vistoria presencial, conferência documental e confirmação das condições finais diretamente com o vendedor.
+  </footer>
+
+  <a class="mobile-offer" href="https://wa.me/557581899850?text=Ol%C3%A1%2C%20Fernando%20Gallindo.%20Quero%20fazer%20uma%20proposta%20pelo%20Jeep%20Commander%20Overland%20T270." target="_blank" rel="noopener">Faça sua proposta</a>
+
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="close" type="button" aria-label="Fechar galeria">×</button>
+    <img src="assets/foto-01.jpeg" alt="Foto ampliada do Jeep Commander">
+  </div>
+
+  <script>
+    const lightbox = document.getElementById("lightbox");
+    const lightboxImage = lightbox.querySelector("img");
+    const closeButton = lightbox.querySelector(".close");
+
+    document.querySelectorAll("[data-photo]").forEach((button) => {
+      button.addEventListener("click", () => {
+        lightboxImage.src = button.dataset.photo;
+        lightbox.classList.add("open");
+        lightbox.setAttribute("aria-hidden", "false");
+      });
+    });
+
+    function closeLightbox() {
+      lightbox.classList.remove("open");
+      lightbox.setAttribute("aria-hidden", "true");
+    }
+
+    closeButton.addEventListener("click", closeLightbox);
+    lightbox.addEventListener("click", (event) => {
+      if (event.target === lightbox) closeLightbox();
+    });
+    document.addEventListener("keydown", (event) => {
+      if (event.key === "Escape") closeLightbox();
+    });
+  </script>
+</body>
+</html>
